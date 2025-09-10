@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aziz's Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    a{
+      text-decoration: none;
+    }
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #ff9800;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 3rem 10%;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #ff9800;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Aziz's Portfolio</h1>
+    <p>1st Year Computer Science Student | Web Development Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>👋 About Me</h2>
+    <p>
+      Hi, I’m Aziz, a first-year computer science student from Tunisia. I love turning ideas into interactive web applications and exploring small database projects with XAMPP. I enjoy learning by building, experimenting, and solving problems, 
+      and I’m always excited to take on new challenges in web development.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>🚀 My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>📄 Formulaire</h3>
+        <p>A simple job application form built with HTML, CSS & JavaScript.</p>
+        <a href="https://github.com/aziz123/formulaire" target="_blank">GitHub</a>
+        <a href="https://randome700.github.io/form-job/" target="_blank">Live Demo</a>
+        
+      </div>
+
+      <div class="card">
+        <h3>✨ Others</h3>
+        <p>Mini web apps, interactive experiments, and small database projects showcasing my learning journey.</p>
+        <a href="https://github.com/aziz123/others" target="_blank">GitHub</a>
+        <a href="https://randome700.github.io/calculator/" target="_blank">Live Demo</a>
+        
+      </div>
+
+      <!-- New Custom Occasion Websites card -->
+      <div class="card">
+        <h3>🎉 Custom Occasion Websites</h3>
+        <p>Personalized websites for birthdays, Ramadan, weddings, or any special event. Each one is unique and tailored to the celebration.</p>
+        <a href="https://github.com/aziz123/others" target="_blank">GitHub</a>
+        <a href="https://randome700.github.io/birthday/" target="_blank">Live Demo</a>
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>📬 Contact</h2>
+    <p>Email: <a href="mailto:beaziz022@gmail.com">beaziz022@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/mohamed-aziz-ben-mansour-0b9190339" target="_blank">linkedin.com/in/your-link</a></p>
+    <p>GitHub: <a href="https://github.com/aziz123" target="_blank">github.com/aziz123</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Aziz. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
